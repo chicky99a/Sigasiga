@@ -48,7 +48,7 @@ export default function EnrollmentForm({ initialCourseId = '', levelTestUrl = '/
       <input id="enrollment-name" name="fullName" autoComplete="name" required maxLength={120} />
       <label htmlFor="enrollment-email">Email{contact ? ' (optional)' : ''}</label>
       <input id="enrollment-email" name="email" type="email" autoComplete="email" required={!contact} maxLength={254} />
-      <label htmlFor="enrollment-phone">Phone number</label>
+      <label htmlFor="enrollment-phone">WhatsApp/Viber number</label>
       <input id="enrollment-phone" name="phone" type="tel" autoComplete="tel" required minLength={6} maxLength={40} />
       <label htmlFor="enrollment-level">Greek level</label>
       <select id="enrollment-level" name="greekLevel" value={level} onChange={event => { setLevel(event.target.value); resetId(); }}>
